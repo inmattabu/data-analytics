@@ -16,3 +16,6 @@ Login credentials for the database are:  psql -h localhost -U rohit -d rohit_db 
      Columns:  **id, customer_email, status, order_total, created_at**
 
 ID which is bigint is automatically calculated by the script. Created_At value is now() time is used.     
+
+****Preview:
+<img width="942" height="1002" alt="image" src="https://github.com/user-attachments/assets/d0a0e3c7-b353-49a0-924b-2b105bc2b47a" />
