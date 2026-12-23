@@ -12,12 +12,6 @@ Demo students on how data is organized in the back-end and retrieved programmati
 
 Login credentials for the database are:  psql -h localhost -U rohit -d rohit_db -P password
 
-\d orders
-                                         Table "public.orders"
-     Column     |           Type           | Collation | Nullable |              Default
-----------------+--------------------------+-----------+----------+------------------------------------
- id             | bigint                   |           | not null | nextval('orders_id_seq'::regclass)
- customer_email | text                     |           | not null |
- status         | text                     |           | not null |
- order_total    | numeric(10,2)            |           | not null |
- created_at     | timestamp with time zone |           | not null | now()
+     Columns:  **id, customer_email, status, order_total, created_at**
+
+ID which is bigint is automatically calculated by the script. Created_At value is now() time is used.     
