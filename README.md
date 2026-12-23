@@ -1,7 +1,16 @@
 # data-analytics
 
-I have a pgsql table called orders, I need a python script that takes input values from user and insert into the table. The login credentials for the database are:  psql -h 118.39.7.90 -U rohit -d rohit_db -P password
+This repository is used to create a back-end data using PGSQL database for simple Orders tables.
+A script will assist to read a csv file with columns, Customer Email, Status, Order Total and inserts into the database. The script name is "insert_order.py".
+Another script called display_data.py will read the data and display on the web-page using Flask app.
 
+#Objectives
+
+Demo students on how data is organized in the back-end and retrieved programmatically and displayed and also analyzed in a dashboard and reports.
+
+#Database Details
+
+Login credentials for the database are:  psql -h localhost -U rohit -d rohit_db -P password
 
 \d orders
                                          Table "public.orders"
