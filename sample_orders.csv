@@ -1,0 +1,7 @@
+customer_email,status,order_total
+rohit@company.com,"PENDING",99.99
+sirish@company.com,"COMPLETED",999.99
+isaac@company.com,"IN_CART",9.99
+likhitha@company.com,"PORCESSED",90.00
+anuja@company.com,"PENDING","50.00"
+suvishesh@company.com,"COMPLETED","25.00"
