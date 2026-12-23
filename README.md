@@ -1,4 +1,4 @@
-# data-analytics
+# Data Analytics  (pgsql and Python)
 
 This repository is used to create a back-end data using PGSQL database for simple Orders tables.
 A script will assist to read a csv file with columns, Customer Email, Status, Order Total and inserts into the database. The script name is "insert_order.py".
@@ -12,6 +12,7 @@ Demo students on how data is organized in the back-end and retrieved programmati
 
 Login credentials for the database are:  psql -h localhost -U rohit -d rohit_db -P password
 
+--Orders table:
      Columns:  **id, customer_email, status, order_total, created_at**
 
 ID which is bigint is automatically calculated by the script. Created_At value is now() time is used.     
