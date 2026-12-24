@@ -1,6 +1,6 @@
 # Data Analytics  (pgsql and Python)
 
-This repository is used to create a back-end data using PGSQL database for simple Orders tables.
+This repository **https://github.com/inmattabu/data-analytics** is used to create a back-end data using PGSQL database for simple Orders tables.
 A script will assist to read a csv file with columns, Customer Email, Status, Order Total and inserts into the database. The script name is "insert_order.py".
 Another script called display_data.py will read the data and display on the web-page using Flask app.
 
