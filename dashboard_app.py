@@ -214,7 +214,7 @@ def fetch_dashboard_data(status_filter="", query=""):
         with connection.cursor(cursor_factory=RealDictCursor) as cursor:
             cursor.execute("SELECT DISTINCT status FROM orders ORDER BY status")
             statuses = [r["status"] for r in cursor.fetchall()]
-
+#     This is Query#2 This will get Total of Orders, Revendue and Average of the Order along with Unique Customers.
             cursor.execute(
                 f"""
                 SELECT
@@ -228,7 +228,7 @@ def fetch_dashboard_data(status_filter="", query=""):
                 params,
             )
             kpis = cursor.fetchone()
-
+#     This is Query#3 gets status by group and order by count.
             cursor.execute(
                 f"""
                 SELECT
@@ -253,7 +253,7 @@ def fetch_dashboard_data(status_filter="", query=""):
                 }
                 for r in breakdown_raw
             ]
-
+#     This is Query#1
             cursor.execute(
                 f"""
                 SELECT id, customer_email, status, order_total
