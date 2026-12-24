@@ -19,3 +19,9 @@ ID which is bigint is automatically calculated by the script. Created_At value i
 
 ****Preview:
 <img width="942" height="1002" alt="image" src="https://github.com/user-attachments/assets/d0a0e3c7-b353-49a0-924b-2b105bc2b47a" />
+
+
+# Preview of the Final Dashboard  
+To Run Dashboard:   $ python3 ./dashboard_app.py     
+
+<img width="1430" height="995" alt="image" src="https://github.com/user-attachments/assets/22ad7711-e1b7-49fb-b0eb-9872b89763d6" />
