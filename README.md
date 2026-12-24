@@ -50,20 +50,28 @@ CREATE TABLE
 
 # inserting data into newly created table
 shirish_db=> insert into test(id,email) values (1,'a@b.com');
+
 INSERT 0 1
+
 shirish_db=> insert into test(id,email) values (2,'sirish@example.com');
+
 INSERT 0 1
+
 shirish_db=> insert into test(id,email) values (3,'rohoth@example.com');
+
 INSERT 0 1
+
 
 # read from the table
 shirish_db=> select * from test;
+
  id |       email
 ----+--------------------
   1 | a@b.com
   2 | sirish@example.com
   3 | rohoth@example.com
 (3 rows)
+
 
 shirish_db=> exit
 
