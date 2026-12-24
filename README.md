@@ -39,10 +39,15 @@ CREATE DATABASE shirish_db OWNER shirish;
 GRANT ALL PRIVILEGES ON DATABASE shirish_db TO shirish;
 
 imatta@labs2jobs:~$ psql -h 127.0.0.1 -U shirish -d shirish_db
+
 Password for user shirish:  password
+
 psql (16.16 (Ubuntu 16.16-0ubuntu0.24.04.1))
+
 SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off)
+
 Type "help" for help.
+
 
 # create a test table
 shirish_db=> create table test (id bigserial, email text);
@@ -57,7 +62,7 @@ shirish_db=> insert into test(id,email) values (2,'sirish@example.com');
 
 INSERT 0 1
 
-shirish_db=> insert into test(id,email) values (3,'rohoth@example.com');
+shirish_db=> insert into test(id,email) values (3,'rohith@example.com');
 
 INSERT 0 1
 
@@ -72,7 +77,7 @@ shirish_db=> select * from test;
   
   2 | sirish@example.com
   
-  3 | rohoth@example.com
+  3 | rohith@example.com
   
 (3 rows)
 
