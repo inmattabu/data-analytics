@@ -25,3 +25,15 @@ ID which is bigint is automatically calculated by the script. Created_At value i
 To Run Dashboard:   $ python3 ./dashboard_app.py     
 
 <img width="1430" height="995" alt="image" src="https://github.com/user-attachments/assets/22ad7711-e1b7-49fb-b0eb-9872b89763d6" />
+
+
+# Lab Task (Create your own Database as below)
+
+CREATE USER rohit WITH PASSWORD 'password';
+CREATE DATABASE rohit_db OWNER rohit;
+GRANT ALL PRIVILEGES ON DATABASE rohit_db TO rohit;
+
+
+CREATE USER shirish WITH PASSWORD 'password';
+CREATE DATABASE shirish_db OWNER shirish;
+GRANT ALL PRIVILEGES ON DATABASE shirish_db TO shirish;
