@@ -67,10 +67,15 @@ shirish_db=> select * from test;
 
  id |       email
 ----+--------------------
+
   1 | a@b.com
+  
   2 | sirish@example.com
+  
   3 | rohoth@example.com
+  
 (3 rows)
+
 
 
 shirish_db=> exit
